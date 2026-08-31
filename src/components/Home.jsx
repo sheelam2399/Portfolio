@@ -1,7 +1,5 @@
 import Typed from './Typed'
 import PainterAvatar from '../images/PainterAvatar.png'
-import LottieAnim from './LottieAnim'
-import Painter from '../LottieFiles/painter.json'
 
 const Home = () => {
   return (
@@ -15,10 +13,10 @@ const Home = () => {
           <Typed />
         </div>
 
-        <LottieAnim
+        <img
           className="illustration"
-          animationData={Painter}
-          loop={true}
+          src="/images/coding-girl.gif"
+          alt="Developer coding illustration"
         />
       </div>
 

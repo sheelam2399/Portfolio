@@ -23,7 +23,7 @@ const ProjectBox = ({
       <h3>{projectName}</h3>
       <p>{description}</p>
       {stack ? <span className="projectStack">{stack}</span> : null}
-      <div>
+      <div className="projectActions">
         {github ? (
           <a
             className="projectbtn"

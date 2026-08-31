@@ -41,7 +41,7 @@ const Projects = () => {
           description="Personal finance tracker built with React and Vite — add expenses, manage categories, and track spending with a clean, intuitive interface."
           stack="React.js · Vite"
           github="https://github.com/sheela2399/Expense_Tracker"
-          demo="https://expenses-tracker-app-two.vercel.app/"
+          demo="https://expense-tracker-henna-two.vercel.app/"
           coverLabel="ET"
           coverColor="#274656"
         />
@@ -50,7 +50,7 @@ const Projects = () => {
           description="Personal developer portfolio built with React and Vite — showcasing experience, skills, education, and projects with a clean multi-page layout."
           stack="React · Vite · React Router · Lottie"
           github="https://github.com/sheelam2399/Portfolio"
-          demo="https://github.com/sheelam2399/Portfolio"
+          demo="https://portfolio-sm-ashen.vercel.app/"
           coverLabel="Sm."
           coverColor="#9067c6"
         />
