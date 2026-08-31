@@ -96,9 +96,15 @@ b {
   color: #9067c6;
   display: flex;
   align-items: center;
+  gap: 8px;
   text-align: center;
   cursor: pointer;
   font-weight: 700;
+}
+
+.LogoIcon {
+  font-size: 30px;
+  flex-shrink: 0;
 }
 
 .NavbarLinks {
